@@ -50,7 +50,7 @@ API gratuita para desenvolvedores.
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=nodejs,python"/>
+<img src="https://skillicons.dev/icons?i=nodejs,python, typescript,java,js,powershell,html,lua,lual"/>
 
 </p>
 
