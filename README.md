@@ -22,7 +22,7 @@ Meu objetivo é criar projetos modernos, eficientes e bem organizados, sempre ap
 
 🚀 Meus Projetos
 
-🤖 Zyron-MD
+🤖 [Kiyora-Hub](https://github.com/GZEE-SCRIPTS-DEV/Kiyora-Hub/tree/main)
 
 Bot para WhatsApp com foco em funcionalidades, automação e praticidade.
 
