@@ -1,7 +1,7 @@
 👋 Olá, eu sou o GzeeScriptsDev!
 
 <h3 align="center">🚀 Bots para WhatsApp • APIs • Automações 🇧🇷</h3><p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Desenvolvedor+Node.js;Criador+do+Zyron-MD;Desenvolvimento+de+Bots;APIs+e+Automações;Sempre+aprendendo+algo+novo!" alt="Animação de apresentação" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Desenvolvedor+Node.js;Criador+do+Zyron-MD;Desenvolvimento+de+Bots;APIs+e+Automações;Desenvolvedor de Sites!" alt="Animação de apresentação" />
 </p>---
 
 👨‍💻 Sobre Mim
